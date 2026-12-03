@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:3C096C,100:5A189A&height=180&section=header&text=Suyash%20Jagtap&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Building+AI+systems+from+scratch;Solving+hard+problems+with+code;Preparing+for+SWE+and+ML+roles" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Building+AI+systems+from+scratch;Solving+hard+problems+with+code;Drawn+to+SWE+and+ML" />
 </p>
 
 <p align="center">
