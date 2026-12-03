@@ -58,6 +58,24 @@ Kalman filter built from scratch for 1D position and velocity estimation from no
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚚 [Real Time Delivery Dispatch System](https://github.com/suyash2312/Real-Time-Delivery-Dispatch-System)
+*Add a one line description here.*
+
+<img src="https://img.shields.io/badge/Python-9D4EDD?style=flat-square&labelColor=10002B"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 [Animation OpenGL](https://github.com/suyash2312/animation-opengl)
+*Add a one line description here.*
+
+<img src="https://img.shields.io/badge/C%2B%2B-9D4EDD?style=flat-square&labelColor=10002B"/> <img src="https://img.shields.io/badge/OpenGL-00B4D8?style=flat-square&labelColor=03045E"/>
+
+</td>
+</tr>
 </table>
 
 <br>
@@ -66,14 +84,6 @@ Kalman filter built from scratch for 1D position and velocity estimation from no
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,pytorch,tensorflow,git,linux&theme=dark" />
-</p>
-
-<br>
-
-<img src="https://img.shields.io/badge/%20-🐍%20CONTRIBUTION%20SNAKE-C77DFF?style=for-the-badge&labelColor=10002B"/>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/suyash2312/suyash2312/output/github-contribution-grid-snake.svg" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A189A,50:3C096C,100:240046&height=120&section=footer" width="100%"/>
