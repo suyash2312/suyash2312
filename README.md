@@ -1,4 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:3C096C,100:5A189A&height=200&section=header&text=Suyash%20Jagtap&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20AI%20systems,%20solving%20hard%20problems,%20preparing%20for%20SWE%20roles&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:3C096C,100:5A189A&height=180&section=header&text=Suyash%20Jagtap&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Building+AI+systems+from+scratch;Solving+hard+problems+with+code;Preparing+for+SWE+and+ML+roles" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/B.Tech-Electrical%20Engineering-9D4EDD?style=for-the-badge&labelColor=10002B"/>
