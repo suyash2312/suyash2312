@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:3C096C,100:5A189A&height=200&section=header&text=Suyash%20Jagtap&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:3C096C,100:5A189A&height=200&section=header&text=Suyash%20Jagtap&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20AI%20systems,%20solving%20hard%20problems,%20preparing%20for%20SWE%20roles&descAlignY=58&descSize=16" width="100%"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/B.Tech-Electrical%20Engineering-9D4EDD?style=for-the-badge&labelColor=10002B"/>
@@ -62,6 +62,14 @@ Kalman filter built from scratch for 1D position and velocity estimation from no
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,pytorch,tensorflow,git,linux&theme=dark" />
+</p>
+
+<br>
+
+<img src="https://img.shields.io/badge/%20-🐍%20CONTRIBUTION%20SNAKE-C77DFF?style=for-the-badge&labelColor=10002B"/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/suyash2312/suyash2312/output/github-contribution-grid-snake.svg" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A189A,50:3C096C,100:240046&height=120&section=footer" width="100%"/>
